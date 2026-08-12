@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محمد × سيما ❤️</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#070509;color:#fff;font-family:Tahoma,Arial,sans-serif;overflow:hidden}
+#app{height:100vh;position:relative;background:radial-gradient(circle at 50% 35%,#40132d 0,#160914 45%,#050408 100%)}
+#stars{position:absolute;inset:0;background-image:radial-gradient(#fff9 1px,transparent 1px);background-size:58px 58px;opacity:.22}
+.screen{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:20px;text-align:center}
+.screen.on{display:flex}.box{width:min(720px,94vw);animation:in .8s ease}
+@keyframes in{from{opacity:0;transform:translateY(28px) scale(.97)}to{opacity:1;transform:none}}
+.kicker{color:#ff9bbb;letter-spacing:3px;font-size:12px;margin-bottom:15px}
+h1{font-size:clamp(40px,11vw,78px);margin:0 0 15px;text-shadow:0 0 28px #ff438b66}
+h2{font-size:clamp(28px,7vw,48px);margin:0 0 18px}
+p{font-size:clamp(17px,4.3vw,24px);line-height:2;margin:10px 0;color:#f8eaf0}
+.pink{color:#ff9bbb;font-weight:bold}.tiny{font-size:13px!important;color:#bbaab3!important}
+.btn{border:1px solid #ff8eb7aa;background:#ff4f9138;color:#fff;border-radius:999px;padding:13px 25px;font-size:16px;margin-top:20px;cursor:pointer}
+.heart{font-size:58px;display:block;animation:beat 1.2s infinite}@keyframes beat{50%{transform:scale(1.18)}}
+.photo{width:min(360px,78vw);height:min(420px,50vh);object-fit:cover;border-radius:24px;box-shadow:0 15px 60px #000,0 0 35px #ff4f9140;border:1px solid #ffffff22;margin:0 auto 20px;display:block}
+#bar{position:fixed;top:15px;left:50%;transform:translateX(-50%);display:flex;gap:6px;z-index:10}.d{width:8px;height:8px;border-radius:50%;background:#614151}.d.a{background:#ff91b8;box-shadow:0 0 10px #ff91b8}
+#back{position:fixed;top:10px;right:12px;z-index:11;display:none;background:#fff1;border:1px solid #fff2;color:#fff;border-radius:18px;padding:7px 12px}
+.finalphotos{display:flex;gap:9px;justify-content:center;margin:15px 0}.finalphotos img{width:90px;height:115px;object-fit:cover;border-radius:14px;opacity:.9}
+</style>
+</head>
+<body>
+<div id="app"><div id="stars"></div><div id="bar"></div><button id="back">رجوع</button>
+
+<section class="screen on" id="s0"><div class="box">
+<span class="heart">♥</span><div class="kicker">فيلم صغير معمول مخصوص لسيما</div>
+<h1>سيما…</h1>
+<p>قبل ما تبدأي، عايزك تعرفي إن كل صورة هنا وراها إحساس.</p>
+<button class="btn" onclick="go(1)">ابدئي الحكاية ✨</button>
+</div></section>
+
+<section class="screen" id="s1"><div class="box">
+<div class="kicker">المشهد الأول</div>
+<img class="photo" src="images/photo1.jpg">
+<h2>أول ما أشوفك…</h2>
+<p>في حاجات العين بتشوفها عادي،<br>بس القلب بيقف عندها شوية.</p>
+<p class="pink">وإنتِ من الحاجات دي. ❤️</p>
+<button class="btn" onclick="go(2)">كملي</button>
+</div></section>
+
+<section class="screen" id="s2"><div class="box">
+<div class="kicker">المشهد الثاني</div>
+<img class="photo" src="images/photo2.jpg">
+<h2>تفاصيلك بتفضل في البال</h2>
+<p>مش محتاج سبب عشان أفتكرك…<br>كفاية إنك بقيتي من التفاصيل اللي قلبي اتعود عليها.</p>
+<button class="btn" onclick="go(3)">المشهد اللي بعده ❤️</button>
+</div></section>
+
+<section class="screen" id="s3"><div class="box">
+<div class="kicker">المشهد الثالث</div>
+<img class="photo" src="images/photo3.jpg">
+<h2>فيكي حاجة مختلفة</h2>
+<p>مش عارف أوصفها بكلمتين،<br>بس عارف إن كل صورة ليكي بتفكرني بنفس الإحساس:</p>
+<p class="pink">"إزاي شخص واحد يفضل واخد كل المساحة دي في القلب؟"</p>
+<button class="btn" onclick="go(4)">كملي الفيلم 🎬</button>
+</div></section>
+
+<section class="screen" id="s4"><div class="box">
+<div class="kicker">المشهد الرابع</div>
+<img class="photo" src="images/photo4.jpg">
+<h2>حتى وقت الزعل…</h2>
+<p>ممكن نتخانق، ممكن نسكت، وممكن الدنيا تلخبطنا…</p>
+<p>بس الصورة الحلوة اللي جوايا ليكي<br>مش بتتمسح بسهولة.</p>
+<p class="pink">"دي سيما… ومكانها لسه موجود." ❤️</p>
+<button class="btn" onclick="go(5)">لسه في كلام</button>
+</div></section>
+
+<section class="screen" id="s5"><div class="box">
+<div class="kicker">المشهد الخامس</div>
+<img class="photo" src="images/photo5.jpg">
+<h2>لو كان ينفع أحفظ لحظة…</h2>
+<p>كنت هحفظ كل لحظة خلتني أبتسم بسببك،<br>وكل مرة حسيت فيها إن وجودك فرق معايا.</p>
+<p class="pink">مش عشان اللحظة… عشان إنتِ اللي كنتِ فيها.</p>
+<button class="btn" onclick="go(6)">آخر رسالة 🌙</button>
+</div></section>
+
+<section class="screen" id="s6"><div class="box">
+<div class="kicker">المشهد السادس</div>
+<img class="photo" src="images/photo6.jpg">
+<h2>سيما… اسمعي دي كويس</h2>
+<p>أنا مش بعمل الصفحة دي عشان أقول كلام وخلاص.</p>
+<p>أنا بس حبيت أسيبلك حاجة تفتكري بيها إنك كنتِ، ولسه، ليكي مكان خاص عندي.</p>
+<p class="pink">ومهما اتغيرت الأيام… الحلو اللي بينا يستاهل يفضل متحفظ في القلب. ❤️</p>
+<button class="btn" onclick="go(7)">اضغطي للنهاية</button>
+</div></section>
+
+<section class="screen" id="s7"><div class="box">
+<span class="heart">♥</span><div class="kicker">المشهد الأخير</div>
+<div class="finalphotos">
+<img src="images/photo2.jpg"><img src="images/photo4.jpg"><img src="images/photo6.jpg">
+</div>
+<h2>محمد × سيما</h2>
+<p>لو دي كانت نهاية الفيلم…<br>فأنا مش عايزها تكون نهاية الحكاية.</p>
+<p class="pink">عايزها تبقى آخر مشهد في فيلم…<br>وأول مشهد في حكاية أحلى. ❤️</p>
+<p class="tiny">اتعملت مخصوص ليكي يا سيما</p>
+<button class="btn" onclick="go(1)">نبدأ من الأول ↻</button>
+</div></section>
+</div>
+<script>
+let cur=0;
+const bar=document.getElementById('bar'),back=document.getElementById('back');
+for(let i=0;i<8;i++){let d=document.createElement('i');d.className='d';bar.appendChild(d)}
+function go(n){document.getElementById('s'+cur).classList.remove('on');cur=n;document.getElementById('s'+cur).classList.add('on');
+[...bar.children].forEach((x,i)=>x.classList.toggle('a',i===cur));back.style.display=cur?'block':'none'}
+back.onclick=()=>go(Math.max(0,cur-1));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowDown')go(Math.min(7,cur+1));if(e.key==='ArrowRight')go(Math.max(0,cur-1))});
+</script>
+</body></html>
