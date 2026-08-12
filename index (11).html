@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حكاية محمد وسيما</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#08060b;color:#fff;font-family:Tahoma,Arial,sans-serif;overflow:hidden}
+#app{height:100vh;position:relative;background:radial-gradient(circle at 50% 35%,#3a1028 0,#150a17 42%,#050409 100%)}
+#stars{position:absolute;inset:0;background-image:radial-gradient(#fff8 1px,transparent 1px);background-size:55px 55px;opacity:.25;animation:drift 18s linear infinite}
+@keyframes drift{to{background-position:110px 110px}}
+.screen{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:25px;text-align:center}.screen.on{display:flex}
+.box{width:min(680px,94vw);animation:up .9s ease}.hidden{display:none}
+@keyframes up{from{opacity:0;transform:translateY(30px) scale(.97)}to{opacity:1;transform:none}}
+.kicker{color:#ff9abb;letter-spacing:3px;font-size:12px;margin-bottom:18px}
+h1{font-size:clamp(38px,11vw,78px);margin:0 0 18px;line-height:1.1;text-shadow:0 0 30px #ff3f8c66}
+h2{font-size:clamp(27px,7vw,48px);margin:0 0 22px}
+p{font-size:clamp(18px,4.5vw,25px);line-height:2;margin:10px 0;color:#f7e9ef}
+.pink{color:#ff9abb}.tiny{font-size:14px;color:#b9aab2;line-height:1.8}
+.btn{border:1px solid #ff8eb7aa;background:#ff4f9140;color:#fff;border-radius:999px;padding:14px 28px;font-size:17px;margin-top:25px;cursor:pointer;box-shadow:0 0 25px #ff3f8c25}
+.heart{font-size:58px;display:block;animation:beat 1.2s infinite}@keyframes beat{50%{transform:scale(1.2)}}
+#bar{position:fixed;top:17px;left:50%;transform:translateX(-50%);display:flex;gap:6px;z-index:5}.d{width:8px;height:8px;border-radius:50%;background:#604353}.d.a{background:#ff8eb7;box-shadow:0 0 10px #ff8eb7}
+#back{position:fixed;top:13px;right:14px;display:none;z-index:5;background:#ffffff12;border:1px solid #ffffff22;color:#fff;border-radius:20px;padding:8px 13px}
+.choice{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.choice .btn{margin:0}
+@media(max-width:450px){.choice{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div id="app"><div id="stars"></div><div id="bar"></div><button id="back">رجوع</button>
+
+<section class="screen on" id="s0"><div class="box">
+<span class="heart">♥</span><div class="kicker">فيلم قصير — بطولة محمد وسيما</div>
+<h1>قبل ما تدخلي…</h1><p>في حكاية صغيرة مكتوب عليها اسمك.</p>
+<button class="btn" onclick="go(1)">ابدئي الحكاية ✨</button>
+</div></section>
+
+<section class="screen" id="s1"><div class="box">
+<div class="kicker">المشهد الأول</div><h2>في يوم… ظهرتِ إنتِ</h2>
+<p>وسط ناس كتير، وأيام كتير، وكلام كتير…<br>لقيت شخص واحد وجوده بقى له معنى مختلف.</p>
+<p class="pink">الشخص ده كان إنتِ يا سيما. ❤️</p>
+<button class="btn" onclick="go(2)">كملي…</button>
+</div></section>
+
+<section class="screen" id="s2"><div class="box">
+<div class="kicker">المشهد الثاني</div><h2>وأنا مكنتش واخد بالي</h2>
+<p>كل مرة كنا بنتكلم فيها، كنتِ بتاخدي حتة صغيرة من قلبي من غير ما أحس.</p>
+<p>لحد ما بقيت مستني كلامك… ومستني وجودك… ومستني حتى أبسط تفصيلة منك.</p>
+<button class="btn" onclick="go(3)">وبعدين؟ ❤️</button>
+</div></section>
+
+<section class="screen" id="s3"><div class="box">
+<div class="kicker">المشهد الثالث</div><h2>عرفت إنك مش عادية</h2>
+<p>مش عشان مفيش غيرك في الدنيا…<br>لكن عشان <span class="pink">مفيش حد كان له نفس الإحساس اللي إنتِ سبتيه.</span></p>
+<p>بقيتِ من الناس اللي مجرد ظهور اسمهم على الشاشة بيغيّر مود اليوم كله.</p>
+<button class="btn" onclick="go(4)">كملي الفيلم 🎬</button>
+</div></section>
+
+<section class="screen" id="s4"><div class="box">
+<div class="kicker">المشهد الرابع</div><h2>حتى لما بنزعل…</h2>
+<p>الزعل عمره ما قدر يمسح الحلو اللي بينا.</p>
+<p>ممكن نتوه في الكلام، ممكن نسكت، ممكن نزعل من بعض…<br>بس في الآخر بفضل فاكر حاجة واحدة:</p>
+<p class="pink">"دي سيما… واللي بينا مش حاجة سهلة تتنسي." ❤️</p>
+<button class="btn" onclick="go(5)">لسه في مشهد…</button>
+</div></section>
+
+<section class="screen" id="s5"><div class="box">
+<div class="kicker">المشهد الخامس</div><h2>لو سألتي قلبي عنك</h2>
+<p>مش هيقول اسمك وبس…</p>
+<p>هيقول إنك ضحكة، وذكرى، وحنية، ووقت حلو…<br>وإن وجودك كان له طعم مختلف.</p>
+<p class="pink">هيقول: "دي واحدة مكانها عندي مش شبه أي حد."</p>
+<button class="btn" onclick="go(6)">آخر مشهد… 🌙</button>
+</div></section>
+
+<section class="screen" id="s6"><div class="box">
+<div class="kicker">المشهد السادس — الرسالة</div><h2>سيما…</h2>
+<p>أنا مش عايز أقول كلام حلو وخلاص.</p>
+<p>أنا عايزك تعرفي إن مهما حصل بينا، هفضل فاكر إنك كنتِ حكاية دخلت حياتي وخلت فيها حاجات كتير أحلى.</p>
+<p class="pink">ولو ليا أمنية… فهي إن الحكاية الحلوة دي متبقاش مجرد ذكرى.</p>
+<button class="btn" onclick="go(7)">اضغطي للنهاية ❤️</button>
+</div></section>
+
+<section class="screen" id="s7"><div class="box">
+<span class="heart">♥</span><div class="kicker">المشهد الأخير؟</div>
+<h2>مش النهاية…</h2>
+<p>لأن أجمل الحكايات مش لازم يكون ليها آخر مشهد.</p>
+<p>يمكن ده آخر مشهد في الفيلم…<br>بس مش لازم يكون آخر مشهد في حكايتنا.</p>
+<p class="pink" style="font-size:30px">محمد × سيما</p>
+<p>حكاية لسه جواها كلام كتير يتقال… ❤️</p>
+<button class="btn" onclick="go(1)">إعادة الفيلم ↻</button>
+<p class="tiny">صُنعت مخصوص لسيما</p>
+</div></section>
+</div>
+
+<script>
+let cur=0,total=8;const bar=document.getElementById('bar'),back=document.getElementById('back');
+for(let i=0;i<8;i++){let d=document.createElement('i');d.className='d';bar.appendChild(d)}
+function go(n){document.getElementById('s'+cur).classList.remove('on');cur=n;document.getElementById('s'+cur).classList.add('on');
+[...bar.children].forEach((x,i)=>x.classList.toggle('a',i===cur));back.style.display=cur?'block':'none'}
+back.onclick=()=>go(Math.max(0,cur-1));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowDown')go(Math.min(7,cur+1));if(e.key==='ArrowRight')go(Math.max(0,cur-1))});
+</script>
+</body></html>
